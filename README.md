@@ -39,8 +39,7 @@ ipl-guessing-game/
 ├── requirements.txt
 ├── README.md
 │
-├── templates/
-│   └── index.html
+├── index.html
 │
 └── static/
 ```
