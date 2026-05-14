@@ -132,7 +132,7 @@ Open: http://localhost:5000/index.html
 
 ---
 
-## 🎮 Game Flow
+##  Game Flow
 
 ```
 [User thinks of IPL player]
@@ -158,7 +158,7 @@ Open: http://localhost:5000/index.html
 
 ---
 
-## 📊 Current IPL Players Database
+##  Current IPL Players Database
 
 **Total Players: 180+**
 
@@ -170,7 +170,7 @@ Open: http://localhost:5000/index.html
 
 ---
 
-## 🔧 Code Architecture
+##  Code Architecture
 
 ```
 Frontend (index.html)
@@ -225,7 +225,7 @@ if confidence >= 80 OR questions >= 8:
 
 ---
 
-## 💾 Data Structure
+## Data Structure
 
 ### Player Object:
 ```python
@@ -255,7 +255,7 @@ if confidence >= 80 OR questions >= 8:
 
 ---
 
-## 🎯 How Questions Work
+## How Questions Work
 
 ### Example Q1: "क्या तुम्हारा खिलाड़ी बल्लेबाज़ है?"
 - **If YES**: Remove all bowlers (50% candidates eliminated)
@@ -270,7 +270,7 @@ if confidence >= 80 OR questions >= 8:
 
 ---
 
-## 🛠️ Customization Options
+##  Customization Options
 
 ### Add More Players
 ```python
@@ -310,7 +310,7 @@ conn = sqlite3.connect('ipl.db')
 
 ---
 
-## 📈 Performance Metrics
+##  Performance Metrics
 
 | Metric | Current | Target |
 |--------|---------|--------|
