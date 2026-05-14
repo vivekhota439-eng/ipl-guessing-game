@@ -1,6 +1,6 @@
-# 🏏 IPL Akinator - Complete Code Package
+# IPL Akinator - Complete Code Package
 
-## 📦 Files Included
+##  Files Included
 
 ### 1. **app.py** - Flask Backend
 ```python
@@ -12,11 +12,11 @@
 ```
 
 **Key Features:**
-- ✅ 180+ IPL players (past & present)
-- ✅ Dynamic question generation using Gemini
-- ✅ Probability-based filtering
-- ✅ Session management
-- ✅ Confidence scoring
+-  180+ IPL players (past & present)
+-  Dynamic question generation using Gemini
+-  Probability-based filtering
+-  Session management
+-  Confidence scoring
 
 **API Endpoints:**
 ```
@@ -39,11 +39,11 @@ GET /api/stats               - Stats देखो
 ```
 
 **Features:**
-- 🎨 Modern gradient UI
-- 📱 Mobile responsive
-- ⚡ Real-time feedback
-- 🎭 Smooth animations
-- 📊 Progress tracking
+-  Modern gradient UI
+-  Mobile responsive
+-  Real-time feedback
+-  Smooth animations
+-  Progress tracking
 
 ---
 
@@ -97,11 +97,11 @@ chmod +x start.sh
 
 ---
 
-## 🚀 Quick Start (3 Steps)
+##  Quick Start (3 Steps)
 
 ### Step 1: Get Gemini API Key
 ```
-👉 https://makersuite.google.com/app/apikeys
+https://makersuite.google.com/app/apikeys
 ```
 
 ### Step 2: Install & Run
@@ -190,7 +190,7 @@ Response → Frontend → Display
 
 ---
 
-## 🧠 How AI Works
+##  How AI Works
 
 ### 1. **Question Generation**
 ```python
@@ -321,9 +321,9 @@ conn = sqlite3.connect('ipl.db')
 
 ---
 
-## 🔒 Security Notes
+##  Security Notes
 
-⚠️ **Important:**
+ **Important:**
 - API Key is sensitive! Don't share in public
 - Use environment variables, not hardcoded
 - Add rate limiting for production
@@ -340,7 +340,7 @@ API_KEY = "sk-123456789"  # Never do this!
 
 ---
 
-## 🌐 Deployment Options
+##  Deployment Options
 
 ### Heroku (Free)
 ```bash
@@ -369,7 +369,7 @@ nohup python app.py &
 
 ---
 
-## 📚 Learning Resources
+##  Learning Resources
 
 - **Flask**: https://flask.palletsprojects.com/
 - **Gemini API**: https://makersuite.google.com/
@@ -379,7 +379,7 @@ nohup python app.py &
 
 ---
 
-## 🐛 Common Issues & Solutions
+##  Common Issues & Solutions
 
 | Issue | Solution |
 |-------|----------|
@@ -390,7 +390,7 @@ nohup python app.py &
 
 ---
 
-## ✅ Checklist Before Deployment
+## Checklist Before Deployment
 
 - [ ] API Key working
 - [ ] All dependencies installed
@@ -405,7 +405,7 @@ nohup python app.py &
 
 ---
 
-## 🎓 Next Level Features
+## Next Level Features
 
 ### Phase 2:
 - [ ] Player stats API integration
@@ -430,7 +430,7 @@ nohup python app.py &
 
 ---
 
-## 📞 Support & Help
+## Support & Help
 
 ### Debug Mode:
 ```python
@@ -449,22 +449,22 @@ curl http://localhost:5000/api/stats
 
 ---
 
-## 🏆 Credits
+##  Credits
 
 **Project Brief**: AI Akinator for IPL Players  
 **Tech Stack**: Flask, Gemini API, HTML/CSS/JS  
 **Database**: 180+ IPL Players (2008-2024)  
-**Status**: ✅ Production Ready
+**Status**: Production Ready
 
 ---
 
-## 📄 License
+##  License
 
 This project is open-source and free to use.
 
 ---
 
-## 🚀 Launch Command
+##  Launch Command
 
 ```bash
 # Windows
@@ -481,7 +481,7 @@ Then open: **http://localhost:5000/index.html**
 
 ---
 
-**Enjoy the game! 🏏🎮**
+**Enjoy the game! **
 
 *"Can AI guess your IPL player?"*
 
